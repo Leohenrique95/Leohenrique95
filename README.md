@@ -1,6 +1,12 @@
-## Olá eu sou o Leonardo Henrique, 
-estudante de Análise e Desenvolvimento de Sistemas ! ##
+## Olá! Eu sou o Leonardo Henrique 👋
 
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, construindo minha trajetória na tecnologia com projetos práticos e muita vontade de aprender.
+
+Minha experiência nas áreas comercial e administrativa trouxe uma visão voltada às necessidades das pessoas — algo que busco aplicar também no desenvolvimento de software.
+
+💻 Tenho interesse em **Java, desenvolvimento web e inteligência artificial**. Nos meus projetos, exploro desde jogos e interfaces até sistemas bancários com machine learning.
+
+🚀 Busco oportunidades de **estágio e colaboração** para colocar meus conhecimentos em prática, aprender com outros profissionais e evoluir como desenvolvedor.
 
 <p>
   <img alt="Java" title="Java" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
