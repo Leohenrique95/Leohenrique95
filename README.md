@@ -8,7 +8,9 @@ Minha experiência nas áreas comercial e administrativa trouxe uma visão volta
 
 🚀 Busco oportunidades de **estágio e colaboração** para colocar meus conhecimentos em prática, aprender com outros profissionais e evoluir como desenvolvedor.
 
-### 💻 Tecnologias que utilizo e estudo
+##
+
+### 💻 Conhecimentos adquiridos em estudo e projetos
 
 <p>
   <img alt="Java" title="Java" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
