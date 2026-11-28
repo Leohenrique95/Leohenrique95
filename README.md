@@ -40,7 +40,7 @@ Minha experiência nas áreas comercial e administrativa trouxe uma visão volta
   
 ##
 
-##Portfólio/contato:
+### Portfólio/contato:
  
 <div> 
   <a href="https://www.linkedin.com/in/leonardo-henrique-203b872a7/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
