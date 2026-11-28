@@ -4,7 +4,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, construindo minha t
 
 Minha experiência nas áreas comercial e administrativa trouxe uma visão voltada às necessidades das pessoas — algo que busco aplicar também no desenvolvimento de software.
 
-💻 Tenho interesse em **Java, desenvolvimento web e inteligência artificial**. Nos meus projetos, exploro desde jogos e interfaces até sistemas bancários com machine learning.
+💻 Tenho interesse em **programação e resolução de problemas**, explorando diferentes linguagens, ferramentas e áreas do desenvolvimento. Gosto de transformar ideias em projetos e entender como cada solução funciona.
 
 🚀 Busco oportunidades de **estágio e colaboração** para colocar meus conhecimentos em prática, aprender com outros profissionais e evoluir como desenvolvedor.
 
